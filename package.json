@@ -1,0 +1,14 @@
+{
+  "name": "proxy-queue",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Lutaev",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1"
+  }
+}
